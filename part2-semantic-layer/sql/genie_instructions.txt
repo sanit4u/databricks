@@ -1,0 +1,5 @@
+- Product KPIs always exclude internal test users (is_internal_user = true) unless the user asks about them.
+- Cost means LLM inference cost in EUR from inference_cost_eur. Never calculate cost from tokens.
+- Country means the country where the account is registered, not the conversation language.
+- Show rates as percentages with one decimal, and cost per conversation in EUR with four decimals.
+- If the user asks for a KPI without a period, ask which period they mean, for example "Do you mean the last full month or the last 7 days?"

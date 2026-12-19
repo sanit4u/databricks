@@ -1,4 +1,3 @@
--- Drop in this order: fct_conversation references dim_user
 DROP TABLE IF EXISTS `ct-san-yt-vid`.ai_assistant.fct_conversation;
 DROP TABLE IF EXISTS `ct-san-yt-vid`.ai_assistant.dim_user;
 

@@ -1,0 +1,1 @@
+If the user asks for any KPI (such as CSAT, resolution rate or cost) without a period, do not pick one. Reply only with a question, for example "Do you mean the last full month or the last 7 days?", and run no query until the user answers.

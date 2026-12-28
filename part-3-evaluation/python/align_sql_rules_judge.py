@@ -1,4 +1,4 @@
-%pip install -U "mlflow[databricks]" "dspy[litellm]"
+%pip install -U "mlflow[databricks]" dspy
 
 from mlflow.genai.judges import make_judge
 

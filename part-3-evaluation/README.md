@@ -16,6 +16,7 @@ Import the notebooks into Databricks (Workspace > Import) and run them on server
 | `sql/02_country_comment.sql` | The column comment that tells Genie that *where* and *market* mean the account country | Step 2 |
 | `sql/clarification_instruction.txt` | The stricter clarification instruction for KPIs without a period | Step 2 |
 | `notebooks/step3_mlflow_evaluation.py` | Runs the 100 golden questions through MLflow and reports accuracy per category, hold-back recall and answer times | Step 3 |
+| `notebooks/align_sql_rules_judge.py` | Labels the `sql_rules` verdicts as human feedback, aligns the judge with DSPy's SIMBA optimizer and compares agreement on held-out traces, before and after | Step 3 |
 | `python/align_sql_rules_judge.py` | Aligns the `sql_rules` judge with human labels, using DSPy | Step 3 |
 | `notebooks/golden_100.py` | Defines the 100-question set, hashes the answers, writes the `golden_questions` table and the agent's benchmarks, and analyses a run | Scaling |
 | `sql/03_golden_questions_table.sql` | The `golden_questions` table | Scaling |

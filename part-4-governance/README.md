@@ -18,4 +18,4 @@ Replace the catalog with `workspace` (or any catalog you can write to), and `SPA
 | `tables/*.md` | The tables from the article |
 
 Import the notebook into Databricks (Workspace > Import) and run it on serverless compute.
-Sections D to F change what everyone sees until section I removes the demo filters.
+Sections D to F change what everyone sees until section I removes or resets the demo filters. the filters would create issue for benchmarks to run
